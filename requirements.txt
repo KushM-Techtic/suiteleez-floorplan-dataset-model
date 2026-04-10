@@ -1,0 +1,13 @@
+pandas
+tqdm
+pillow
+pymupdf
+
+# Optional but recommended for full pipeline:
+albumentations
+opencv-python-headless
+ezdxf
+matplotlib
+imagehash
+shapely
+

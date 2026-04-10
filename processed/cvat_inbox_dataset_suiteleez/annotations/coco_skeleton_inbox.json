@@ -1,0 +1,262 @@
+{
+  "info": {
+    "description": "COCO skeleton for CVAT labeling (annotations empty)."
+  },
+  "licenses": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "wall"
+    },
+    {
+      "id": 2,
+      "name": "door"
+    },
+    {
+      "id": 3,
+      "name": "window"
+    },
+    {
+      "id": 4,
+      "name": "staircase"
+    },
+    {
+      "id": 5,
+      "name": "bedroom"
+    },
+    {
+      "id": 6,
+      "name": "kitchen"
+    },
+    {
+      "id": 7,
+      "name": "bathroom"
+    },
+    {
+      "id": 8,
+      "name": "living room"
+    },
+    {
+      "id": 9,
+      "name": "office"
+    },
+    {
+      "id": 10,
+      "name": "corridor"
+    },
+    {
+      "id": 11,
+      "name": "closet"
+    },
+    {
+      "id": 12,
+      "name": "elevator"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "images/train/000_Exchange1st Floor__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 2,
+      "file_name": "images/train/001_Exchange2nd Floor__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 3,
+      "file_name": "images/train/002_36th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 4,
+      "file_name": "images/train/003_Floor Plan Perfect!.png",
+      "width": 1159,
+      "height": 898,
+      "split": "train"
+    },
+    {
+      "id": 5,
+      "file_name": "images/train/004_Floor Plans  47 Newtown Ln EH  PDF__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 6,
+      "file_name": "images/train/005_image (1).png",
+      "width": 1164,
+      "height": 900,
+      "split": "train"
+    },
+    {
+      "id": 7,
+      "file_name": "images/train/006_image.png",
+      "width": 1163,
+      "height": 897,
+      "split": "train"
+    },
+    {
+      "id": 8,
+      "file_name": "images/train/007_Suite D  23012950RSF__p0000.png",
+      "width": 2750,
+      "height": 2125,
+      "split": "train"
+    },
+    {
+      "id": 9,
+      "file_name": "images/train/008_View the Suite Floor Plan  Matterport Link  Suite C  340 at 2005 RSF__p0000.png",
+      "width": 2750,
+      "height": 2125,
+      "split": "train"
+    },
+    {
+      "id": 10,
+      "file_name": "images/train/009_View the Suite Floor Plan  Matterport Link  Suite C  442 at 1244 RSF__p0000.png",
+      "width": 2750,
+      "height": 2125,
+      "split": "train"
+    },
+    {
+      "id": 11,
+      "file_name": "images/train/010_View the Suite Floor Plan  Matterport Link  Suite C  444 at 4115 RSF__p0000.png",
+      "width": 2750,
+      "height": 2125,
+      "split": "train"
+    },
+    {
+      "id": 12,
+      "file_name": "images/train/011_View the Suite Floor Plan  Matterport Link  Suite C  446 at 2600 RSF__p0000.png",
+      "width": 2750,
+      "height": 2125,
+      "split": "train"
+    },
+    {
+      "id": 13,
+      "file_name": "images/train/012_View the Suite Floor Plan  Matterport Link  Suite E  480 at 37120 RSF__p0000.png",
+      "width": 2750,
+      "height": 2125,
+      "split": "train"
+    },
+    {
+      "id": 14,
+      "file_name": "images/train/013_WFC12th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 15,
+      "file_name": "images/train/014_WFC16th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 16,
+      "file_name": "images/train/015_WFC19th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 17,
+      "file_name": "images/train/016_WFC21st Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 18,
+      "file_name": "images/train/017_WFC26th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 19,
+      "file_name": "images/train/018_WFC28th Floor Plan (1)__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 20,
+      "file_name": "images/train/019_WFC28th Floor Plan Partially Done __p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 21,
+      "file_name": "images/train/020_WFC30th Floor Plan Less Partially Done__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 22,
+      "file_name": "images/train/021_WFC31st Floor Plan Completely Empty__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 23,
+      "file_name": "images/train/022_WFC33rd Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 24,
+      "file_name": "images/train/023_WFC34th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 25,
+      "file_name": "images/train/024_WFC36th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 26,
+      "file_name": "images/train/025_WFC5th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 27,
+      "file_name": "images/train/026_WFC6th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 28,
+      "file_name": "images/train/027_WFC7th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    },
+    {
+      "id": 29,
+      "file_name": "images/train/028_WFC8th Floor Plan__p0000.png",
+      "width": 2125,
+      "height": 2750,
+      "split": "train"
+    }
+  ],
+  "annotations": []
+}

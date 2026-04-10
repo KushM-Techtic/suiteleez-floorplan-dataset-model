@@ -1,0 +1,3 @@
+building_id,rows,rows_with_image_path,min_width,max_width,min_height,max_height,splits
+CAD Files-20260402T065411Z-1-001,158,2,2048.0,2048.0,1583.0,1583.0,[]
+Floor Plans-20260402T065303Z-1-001,135,113,945.0,5280.0,992.0,4080.0,"['test', 'train', 'val']"

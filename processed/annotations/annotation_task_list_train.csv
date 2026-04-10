@@ -1,0 +1,94 @@
+split,building_id,image_path,file_name
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/101 4th floor 6,644 SF/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/101 5th floor 5,945 SF/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/101 8th floor/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/10th floor space 99 Wood Ave/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/1st_Floor_-_1-800_Doctors_Floor_Plan/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/2,523 SF 10th floor space 99 Wood Ave/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/2096SF_Available_091321/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/21005-74B-LSF_2022-06-09 UPDATED/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/21005-74B-LSF_2022-06-09 UPDATED/page_0002.png,page_0002.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/21005_76 B-LSF_2022-06-09 UPDATED/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/21005_76 B-LSF_2022-06-09 UPDATED/page_0001.png,page_0001.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/21005_76 B-LSF_2022-06-09 UPDATED/page_0002.png,page_0002.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/25 A Hanover Rd_3rd fl_Available_11-11-14/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/25B Hanover Road _1st floor_Levin  Humphries_10-24-17/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/2nd_Floor_-_Atrium_Staffing_Floor_Plan/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/2nd_Floor_-_JPMC_floor_plan/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part1/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part10/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part11/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part12/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part13/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part14/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part15/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part16/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part17/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part18/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part2/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part3/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part7/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part8/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/33 WASHINGTON STREET - EXISTING FLOOR PLANS 7-17-2024_Part9/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/3rd floor 99  4370 SF/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/3rd_Floor_-_Stern_Strategy_Floor_Plan/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/44 Whippany, 2nd Floor, 10,000-52,681 SF/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/44 Whippany, 2nd Floor, AON space/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/44 Whippany_1st Floor_6,000 RSF/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/44 Whippany_2nd Floor_21,681 RSF/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/440 460 Swedesford PA - OM 1.18.22_Part20/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/440 460 Swedesford PA - OM 1.18.22_Part21/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/440 460 Swedesford PA - OM 1.18.22_Part22/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/440 460 Swedesford PA - OM 1.18.22_Part23/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/440 460 Swedesford PA - OM 1.18.22_Part24/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/440 460 Swedesford PA - OM 1.18.22_Part25/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/440 460 Swedesford PA - OM 1.18.22_Part26/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/555 Croton Road OM_Part15/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/555 Croton Road OM_Part16/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/555 Croton Road OM_Part17/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/555 Croton Road OM_Part18/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/5th floor 4,603 RSF/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/5th floor/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/8 Campus Drive-2025-06-17-17-18-32_V2_Part3/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/8th floor 101Wood Subdivide/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,"processed/images_v2/Floor Plans-20260402T065303Z-1-001/99 Wood 3rd floor 4,370 SF/page_0000.png",page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/CW Broadway Ridge_OM Low Resolution_Part19/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/CW Broadway Ridge_OM Low Resolution_Part21/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/CW Broadway Ridge_OM Low Resolution_Part22/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/CW Broadway Ridge_OM Low Resolution_Part23/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Conti 1st & 4th Floor/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Conti 1st & 4th Floor/page_0001.png,page_0001.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floor plans with LXDs/page_0001.png,page_0001.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floor plans with LXDs/page_0002.png,page_0002.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floor plans with LXDs/page_0003.png,page_0003.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floor plans with LXDs/page_0004.png,page_0004.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floor plans with LXDs/page_0005.png,page_0005.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floor plans with LXDs/page_0006.png,page_0006.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floor plans with LXDs/page_0007.png,page_0007.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floor plans with LXDs/page_0008.png,page_0008.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_1st_700Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_1st_800Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_2nd_700Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_2nd_800Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_3rd_800Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_4th_700Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_4th_800Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_5th_700Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_5th_800Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_7th_700Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/Floorplate_7th_800Tower_Clean/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/HLII - 3rd FL - As of 10.31.21/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/HLII - Floor 1 - 2016-09-19/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/HLII - Floor 4 - 2016-09-19/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/HLII - Floor 6 - 2016-09-19/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/HLII - Floor 7 - 2016-09-19/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/HLII - Floor 8 - 2016-09-19/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/LL_&_3rd_-_MassMutual_Floor_Plans/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/LL_&_3rd_-_MassMutual_Floor_Plans/page_0001.png,page_0001.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/OCH - Floors 1-4 - Floor Plans- One Chagrin_Part1/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/OCH - Floors 1-4 - Floor Plans- One Chagrin_Part2/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/OCH - Floors 1-4 - Floor Plans- One Chagrin_Part3/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/TCH 1 (2)/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/TCH 4 (2)/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/The Arbors_8 Campus Brochure low-res spread_Part3/page_0000.png,page_0000.png
+train,Floor Plans-20260402T065303Z-1-001,processed/images_v2/Floor Plans-20260402T065303Z-1-001/The Arbors_8 Campus Brochure low-res spread_Part4/page_0000.png,page_0000.png

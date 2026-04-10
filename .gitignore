@@ -1,0 +1,94 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+*.pem
+
+# --- OS & editors ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-*
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Large / generated data ---
+processed/images/
+processed/images_v2/
+
+raw/
+raw_images/
+incoming/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.rar
+
+*.dwg
+*.dxf
+# *.pdf
+
+# --- CVAT (own repo; don’t vendor) ---
+cvat/
+
+# --- ML / checkpoints / runs ---
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+wandb/
+lightning_logs/
+runs/
+
+*.sqlite3-journal
+
+# --- Logs & temp ---
+*.log
+logs/
+tmp/
+temp/
+.cache/

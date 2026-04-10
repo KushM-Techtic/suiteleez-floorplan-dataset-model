@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "wall"
+  },
+  {
+    "id": 2,
+    "name": "door"
+  },
+  {
+    "id": 3,
+    "name": "window"
+  },
+  {
+    "id": 4,
+    "name": "staircase"
+  },
+  {
+    "id": 5,
+    "name": "bedroom"
+  },
+  {
+    "id": 6,
+    "name": "kitchen"
+  },
+  {
+    "id": 7,
+    "name": "bathroom"
+  },
+  {
+    "id": 8,
+    "name": "living room"
+  },
+  {
+    "id": 9,
+    "name": "office"
+  },
+  {
+    "id": 10,
+    "name": "corridor"
+  },
+  {
+    "id": 11,
+    "name": "closet"
+  },
+  {
+    "id": 12,
+    "name": "elevator"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "rows_total": 293,
+  "rows_with_image_path": 115,
+  "rows_with_image_missing": 178,
+  "building_id_unique": 2,
+  "split_counts": {
+    "NaN": 180,
+    "train": 93,
+    "val": 15,
+    "test": 5
+  },
+  "building_counts": {
+    "CAD Files-20260402T065411Z-1-001": 158,
+    "Floor Plans-20260402T065303Z-1-001": 135
+  },
+  "image_width": {
+    "min": 945.0,
+    "max": 5280.0,
+    "mean": 2183.6521739130435
+  },
+  "image_height": {
+    "min": 992.0,
+    "max": 4080.0,
+    "mean": 1598.9130434782608
+  }
+}

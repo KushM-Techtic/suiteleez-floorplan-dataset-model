@@ -1,0 +1,304 @@
+{
+  "info": {
+    "description": "COCO skeleton for CVAT labeling (annotations empty)."
+  },
+  "licenses": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "wall"
+    },
+    {
+      "id": 2,
+      "name": "door"
+    },
+    {
+      "id": 3,
+      "name": "window"
+    },
+    {
+      "id": 4,
+      "name": "staircase"
+    },
+    {
+      "id": 5,
+      "name": "bedroom"
+    },
+    {
+      "id": 6,
+      "name": "kitchen"
+    },
+    {
+      "id": 7,
+      "name": "bathroom"
+    },
+    {
+      "id": 8,
+      "name": "living room"
+    },
+    {
+      "id": 9,
+      "name": "office"
+    },
+    {
+      "id": 10,
+      "name": "corridor"
+    },
+    {
+      "id": 11,
+      "name": "closet"
+    },
+    {
+      "id": 12,
+      "name": "elevator"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "images/train/000_page_0000.png",
+      "width": 1320,
+      "height": 1020,
+      "split": "train"
+    },
+    {
+      "id": 2,
+      "file_name": "images/train/001_page_0000.png",
+      "width": 1320,
+      "height": 1020,
+      "split": "train"
+    },
+    {
+      "id": 3,
+      "file_name": "images/train/002_page_0000.png",
+      "width": 2040,
+      "height": 1320,
+      "split": "train"
+    },
+    {
+      "id": 4,
+      "file_name": "images/train/003_page_0000.png",
+      "width": 1020,
+      "height": 1320,
+      "split": "train"
+    },
+    {
+      "id": 5,
+      "file_name": "images/train/004_page_0000.png",
+      "width": 2040,
+      "height": 1320,
+      "split": "train"
+    },
+    {
+      "id": 6,
+      "file_name": "images/train/005_page_0000.png",
+      "width": 1020,
+      "height": 1320,
+      "split": "train"
+    },
+    {
+      "id": 7,
+      "file_name": "images/train/006_page_0000.png",
+      "width": 2040,
+      "height": 1320,
+      "split": "train"
+    },
+    {
+      "id": 8,
+      "file_name": "images/train/007_page_0000.png",
+      "width": 4332,
+      "height": 3062,
+      "split": "train"
+    },
+    {
+      "id": 9,
+      "file_name": "images/train/008_page_0002.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 10,
+      "file_name": "images/train/009_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 11,
+      "file_name": "images/train/010_page_0001.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 12,
+      "file_name": "images/train/011_page_0002.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 13,
+      "file_name": "images/train/012_page_0000.png",
+      "width": 2040,
+      "height": 1320,
+      "split": "train"
+    },
+    {
+      "id": 14,
+      "file_name": "images/train/013_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 15,
+      "file_name": "images/train/014_page_0000.png",
+      "width": 5040,
+      "height": 3600,
+      "split": "train"
+    },
+    {
+      "id": 16,
+      "file_name": "images/train/015_page_0000.png",
+      "width": 1320,
+      "height": 1020,
+      "split": "train"
+    },
+    {
+      "id": 17,
+      "file_name": "images/train/016_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 18,
+      "file_name": "images/train/017_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 19,
+      "file_name": "images/train/018_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 20,
+      "file_name": "images/train/019_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "train"
+    },
+    {
+      "id": 21,
+      "file_name": "images/val/000_page_0000.png",
+      "width": 1320,
+      "height": 2040,
+      "split": "val"
+    },
+    {
+      "id": 22,
+      "file_name": "images/val/001_page_0001.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "val"
+    },
+    {
+      "id": 23,
+      "file_name": "images/val/002_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "val"
+    },
+    {
+      "id": 24,
+      "file_name": "images/val/003_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "val"
+    },
+    {
+      "id": 25,
+      "file_name": "images/val/004_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "val"
+    },
+    {
+      "id": 26,
+      "file_name": "images/val/005_page_0000.png",
+      "width": 1320,
+      "height": 1020,
+      "split": "val"
+    },
+    {
+      "id": 27,
+      "file_name": "images/val/006_page_0000.png",
+      "width": 1340,
+      "height": 999,
+      "split": "val"
+    },
+    {
+      "id": 28,
+      "file_name": "images/val/007_page_0000.png",
+      "width": 5280,
+      "height": 4080,
+      "split": "val"
+    },
+    {
+      "id": 29,
+      "file_name": "images/val/008_page_0000.png",
+      "width": 1320,
+      "height": 1020,
+      "split": "val"
+    },
+    {
+      "id": 30,
+      "file_name": "images/val/009_page_0000.png",
+      "width": 1320,
+      "height": 1020,
+      "split": "val"
+    },
+    {
+      "id": 31,
+      "file_name": "images/test/000_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "test"
+    },
+    {
+      "id": 32,
+      "file_name": "images/test/001_page_0000.png",
+      "width": 4320,
+      "height": 2880,
+      "split": "test"
+    },
+    {
+      "id": 33,
+      "file_name": "images/test/002_page_0000.png",
+      "width": 1320,
+      "height": 1020,
+      "split": "test"
+    },
+    {
+      "id": 34,
+      "file_name": "images/test/003_page_0000.png",
+      "width": 1320,
+      "height": 1020,
+      "split": "test"
+    },
+    {
+      "id": 35,
+      "file_name": "images/test/004_page_0000.png",
+      "width": 945,
+      "height": 1112,
+      "split": "test"
+    }
+  ],
+  "annotations": []
+}

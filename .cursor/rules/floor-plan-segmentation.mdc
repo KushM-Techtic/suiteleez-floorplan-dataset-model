@@ -1,0 +1,19 @@
+---
+description: Floor-plan dataset workflow conventions (COCO + ETL/EDA)
+globs: **/*.py
+alwaysApply: false
+---
+
+# Floor-plan dataset conventions
+
+When preparing training data for architectural floor-plan segmentation:
+
+- Follow the ETL/EDA flow in `docs/SKILL.md`: `extract -> EDA -> transform annotations -> clean -> preprocess/augment -> split -> load manifest`.
+- Use a stable COCO `categories` taxonomy (stable integer `id` <-> `name`) for: walls, doors, windows, staircases, and room polygons + room types.
+- If you crop/pad an image, you must also shift polygon coordinates to the new pixel space.
+- Training augmentations:
+  - Allowed: horizontal flip (domain decision), small-angle rotation only if label rotation is consistent, brightness/contrast, mild noise.
+  - Disallowed: `VerticalFlip` (floor plans are orientation-sensitive).
+- Dataset splitting must be at `building` (or site) level, not per image/page.
+- For recoverable data-quality issues, use `warnings.warn` (not `print`); reserve `raise` for invariant violations.
+
